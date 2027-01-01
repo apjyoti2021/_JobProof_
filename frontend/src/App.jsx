@@ -33,7 +33,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/scan-pdf',
+        'https://jobproof-backend.onrender.com/scan-pdf',
         {
           method: 'POST',
           body: formData,
